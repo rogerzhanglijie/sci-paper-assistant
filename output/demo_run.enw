@@ -1,0 +1,237 @@
+%0 Journal Article
+%A Sandmann S
+%A Hegselmann S
+%A Fujarski M
+%A Bickmann L
+%A Wild B
+%A Eils R
+%A Varghese J
+%D 2025
+%T Benchmark evaluation of DeepSeek large language models in clinical decision-making.
+%J Nature medicine
+%U https://pubmed.ncbi.nlm.nih.gov/40267970/
+%R 10.1038/s41591-025-03727-2
+%M 40267970
+
+%0 Journal Article
+%A Loftus TJ
+%A Tighe PJ
+%A Filiberto AC
+%A Efron PA
+%A Brakenridge SC
+%A Mohr AM
+%A Rashidi P
+%A Upchurch GR Jr
+%A Bihorac A
+%D 2020
+%T Artificial Intelligence and Surgical Decision-making.
+%J JAMA surgery
+%U https://pubmed.ncbi.nlm.nih.gov/31825465/
+%R 10.1001/jamasurg.2019.4917
+%M 31825465
+
+%0 Journal Article
+%A Pinsky MR
+%A Bedoya A
+%A Bihorac A
+%A Celi L
+%A Churpek M
+%A Economou-Zavlanos NJ
+%A Elbers P
+%A Saria S
+%A Liu V
+%A Lyons PG
+%A Shickel B
+%A Toral P
+%A Tscholl D
+%A Clermont G
+%D 2024
+%T Use of artificial intelligence in critical care: opportunities and obstacles.
+%J Critical care (London, England)
+%U https://pubmed.ncbi.nlm.nih.gov/38589940/
+%R 10.1186/s13054-024-04860-z
+%M 38589940
+
+%0 Journal Article
+%A Pladet L
+%A Luijken K
+%A Fresiello L
+%A Miranda DDR
+%A Hermens JA
+%A Smeden MV
+%A Cremer O
+%A Donker DW
+%A Meuwese CL
+%D 2023
+%T Clinical decision support for ExtraCorporeal Membrane Oxygenation: Will we fly by wire?
+%J Perfusion
+%U https://pubmed.ncbi.nlm.nih.gov/37078916/
+%R 10.1177/02676591231163688
+%M 37078916
+
+%0 Journal Article
+%A Gong EJ
+%A Bang CS
+%A Lee JJ
+%A Baik GH
+%A Lim H
+%A Jeong JH
+%A Choi SW
+%A Cho J
+%A Kim DY
+%A Lee KB
+%A Shin SI
+%A Sigmund D
+%A Moon BI
+%A Park SC
+%A Lee SH
+%A Bang KB
+%A Son DS
+%D 2023
+%T Deep learning-based clinical decision support system for gastric neoplasms in real-time endoscopy: development and validation study.
+%J Endoscopy
+%U https://pubmed.ncbi.nlm.nih.gov/36754065/
+%R 10.1055/a-2031-0691
+%M 36754065
+
+%0 Journal Article
+%A Ferber D
+%A El Nahhas OSM
+%A Wölflein G
+%A Wiest IC
+%A Clusmann J
+%A Leßmann ME
+%A Foersch S
+%A Lammert J
+%A Tschochohei M
+%A Jäger D
+%A Salto-Tellez M
+%A Schultz N
+%A Truhn D
+%A Kather JN
+%D 2025
+%T Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology.
+%J Nature cancer
+%U https://pubmed.ncbi.nlm.nih.gov/40481323/
+%R 10.1038/s43018-025-00991-6
+%M 40481323
+
+%0 Journal Article
+%A Vorontsov E
+%A Bozkurt A
+%A Casson A
+%A Shaikovski G
+%A Zelechowski M
+%A Severson K
+%A Zimmermann E
+%A Hall J
+%A Tenenholtz N
+%A Fusi N
+%A Yang E
+%A Mathieu P
+%A van Eck A
+%A Lee D
+%A Viret J
+%A Robert E
+%A Wang YK
+%A Kunz JD
+%A Lee MCH
+%A Bernhard JH
+%A Godrich RA
+%A Oakley G
+%A Millar E
+%A Hanna M
+%A Wen H
+%A Retamero JA
+%A Moye WA
+%A Yousfi R
+%A Kanan C
+%A Klimstra DS
+%A Rothrock B
+%A Liu S
+%A Fuchs TJ
+%D 2024
+%T A foundation model for clinical-grade computational pathology and rare cancers detection.
+%J Nature medicine
+%U https://pubmed.ncbi.nlm.nih.gov/39039250/
+%R 10.1038/s41591-024-03141-0
+%M 39039250
+
+%0 Journal Article
+%A Campanella G
+%A Hanna MG
+%A Geneslaw L
+%A Miraflor A
+%A Werneck Krauss Silva V
+%A Busam KJ
+%A Brogi E
+%A Reuter VE
+%A Klimstra DS
+%A Fuchs TJ
+%D 2019
+%T Clinical-grade computational pathology using weakly supervised deep learning on whole slide images.
+%J Nature medicine
+%U https://pubmed.ncbi.nlm.nih.gov/31308507/
+%R 10.1038/s41591-019-0508-1
+%M 31308507
+
+%0 Journal Article
+%A Tentori CA
+%A Gregorio C
+%A Robin M
+%A Gagelmann N
+%A Gurnari C
+%A Ball S
+%A Caballero Berrocal JC
+%A Lanino L
+%A D'Amico S
+%A Spreafico M
+%A Maggioni G
+%A Travaglino E
+%A Sauta E
+%A Meggendorfer M
+%A Zhao LP
+%A Campagna A
+%A GenoMed4All, Synthema, GESMD, FISIM, and EuroBloodNET
+%A Savevski V
+%A Santoro A
+%A Al Ali N
+%A Sallman D
+%A Sole F
+%A Garcia-Manero G
+%A Germing U
+%A Kroger N
+%A Kordasti S
+%A Santini V
+%A Sanz G
+%A Kern W
+%A Platzbecker U
+%A Diez-Campelo M
+%A Maciejewski JP
+%A Ades L
+%A Fenaux P
+%A Haferlach T
+%A Zeidan AM
+%A Castellani G
+%A Komrokji R
+%A Ieva F
+%A Della Porta MG
+%A GenoMed4all and Synthema Consortiums
+%D 2024
+%T Clinical and Genomic-Based Decision Support System to Define the Optimal Timing of Allogeneic Hematopoietic Stem-Cell Transplantation in Patients With Myelodysplastic Syndromes.
+%J Journal of clinical oncology : official journal of the American Society of Clinical Oncology
+%U https://pubmed.ncbi.nlm.nih.gov/38723212/
+%R 10.1200/JCO.23.02175
+%M 38723212
+
+%0 Journal Article
+%A Heydari K
+%A Enichen EJ
+%A Li B
+%A Kvedar JC
+%D 2025
+%T Incorporating large language models as clinical decision support in oncology: the Woollie model.
+%J NPJ digital medicine
+%U https://pubmed.ncbi.nlm.nih.gov/40825846/
+%R 10.1038/s41746-025-01941-3
+%M 40825846

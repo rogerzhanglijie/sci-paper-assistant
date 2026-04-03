@@ -1,0 +1,149 @@
+%0 Journal Article
+%A Sajal H
+%A Mohan A
+%A Raju R
+%A Nadh AG
+%D 2026
+%T AI-driven generative framework integrating ML-QSAR and fragment learning for isoform-selective PI3K inhibitor design.
+%J Molecular diversity
+%U https://pubmed.ncbi.nlm.nih.gov/41739387/
+%R 10.1007/s11030-026-11486-6
+%M 41739387
+
+%0 Journal Article
+%A Yoshizawa T
+%A Ishida S
+%A Sato T
+%A Ohta M
+%A Honma T
+%A Terayama K
+%D 2022
+%T Selective Inhibitor Design for Kinase Homologs Using Multiobjective Monte Carlo Tree Search.
+%J Journal of chemical information and modeling
+%U https://pubmed.ncbi.nlm.nih.gov/36334094/
+%R 10.1021/acs.jcim.2c00787
+%M 36334094
+
+%0 Journal Article
+%A Chandrasekaran J
+%A Gopal D
+%A Sureshkumar LV
+%A Santhiyagu IX
+%A Senthil Kumar V
+%A Munuswamy B
+%A Gani BFHMY
+%A Agrawal M
+%D 2025
+%T Integrated AI and machine learning pipeline identifies novel WEE1 kinase inhibitors for targeted cancer therapy.
+%J Molecular diversity
+%U https://pubmed.ncbi.nlm.nih.gov/40106128/
+%R 10.1007/s11030-025-11157-y
+%M 40106128
+
+%0 Journal Article
+%A Wang Y
+%A Wang C
+%A Liu T
+%A Qi H
+%A Chen S
+%A Cai X
+%A Zhang M
+%A Aliper A
+%A Ren F
+%A Ding X
+%A Zhavoronkov A
+%D 2024
+%T Discovery of Tetrahydropyrazolopyrazine Derivatives as Potent and Selective MYT1 Inhibitors for the Treatment of Cancer.
+%J Journal of medicinal chemistry
+%U https://pubmed.ncbi.nlm.nih.gov/38146659/
+%R 10.1021/acs.jmedchem.3c01476
+%M 38146659
+
+%0 Journal Article
+%A Matore BW
+%A Murmu A
+%A Roy PP
+%A Singh J
+%D 2026
+%T Computational exploration and discovery of dual EGFR-CDK2 kinase inhibitors: AI-ML powered bioisosteric design, 3D QSAR, docking, DFT and ADMET analysis of novel phthalimide derivatives.
+%J SAR and QSAR in environmental research
+%U https://pubmed.ncbi.nlm.nih.gov/41766492/
+%R 10.1080/1062936X.2026.2631024
+%M 41766492
+
+%0 Journal Article
+%A Liu X
+%A Xu J
+%A Zheng S
+%A Yang Y
+%A Xie Y
+%A Liu J
+%A Zhong J
+%A Zhang H
+%A Chen J
+%A Dai C
+%A Wang D
+%A Luo J
+%A Chen X
+%A Zhong F
+%A Ye ZC
+%D 2025
+%T AI-driven discovery of brain-penetrant Galectin-3 inhibitors for Alzheimer's disease therapy.
+%J Pharmacological research
+%U https://pubmed.ncbi.nlm.nih.gov/40543907/
+%R 10.1016/j.phrs.2025.107834
+%M 40543907
+
+%0 Journal Article
+%A Ambreen S
+%A Umar M
+%A Noor A
+%A Jain H
+%A Ali R
+%D 2025
+%T Advanced AI and ML frameworks for transforming drug discovery and optimization: With innovative insights in polypharmacology, drug repurposing, combination therapy and nanomedicine.
+%J European journal of medicinal chemistry
+%U https://pubmed.ncbi.nlm.nih.gov/39721292/
+%R 10.1016/j.ejmech.2024.117164
+%M 39721292
+
+%0 Journal Article
+%A Jaiswal R
+%A Bhati G
+%A Shukla S
+%A Ahmed S
+%A Siddiqi MI
+%D 2026
+%T Graph neural network-guided identification and biological evaluation of potential AKT1 inhibitors for triple-negative breast cancer.
+%J Computers in biology and medicine
+%U https://pubmed.ncbi.nlm.nih.gov/41576687/
+%R 10.1016/j.compbiomed.2026.111481
+%M 41576687
+
+%0 Journal Article
+%A Harrigan JA
+%A Jacq X
+%A Martin NM
+%A Jackson SP
+%D 2018
+%T Deubiquitylating enzymes and drug discovery: emerging opportunities.
+%J Nature reviews. Drug discovery
+%U https://pubmed.ncbi.nlm.nih.gov/28959952/
+%R 10.1038/nrd.2017.152
+%M 28959952
+
+%0 Journal Article
+%A Sun Q
+%A Wang H
+%A Xie J
+%A Wang L
+%A Mu J
+%A Li J
+%A Ren Y
+%A Lai L
+%D 2025
+%T Computer-Aided Drug Discovery for Undruggable Targets.
+%J Chemical reviews
+%U https://pubmed.ncbi.nlm.nih.gov/40423592/
+%R 10.1021/acs.chemrev.4c00969
+%M 40423592

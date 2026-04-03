@@ -1,0 +1,1208 @@
+{
+  "query": "AI-driven drug discovery for kinase inhibitor optimization",
+  "retrieved_at": "2026-04-02T15:41:55.342227",
+  "total_results": 40,
+  "citations": [
+    {
+      "paper_id": "PMID:39721292",
+      "external_ids": {
+        "PubMed": "39721292",
+        "DOI": "10.1016/j.ejmech.2024.117164"
+      },
+      "title": "Advanced AI and ML frameworks for transforming drug discovery and optimization: With innovative insights in polypharmacology, drug repurposing, combination therapy and nanomedicine.",
+      "authors": [
+        "Ambreen S",
+        "Umar M",
+        "Noor A",
+        "Jain H",
+        "Ali R"
+      ],
+      "year": 2025,
+      "venue": "European journal of medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39721292/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:36334094",
+      "external_ids": {
+        "PubMed": "36334094",
+        "DOI": "10.1021/acs.jcim.2c00787"
+      },
+      "title": "Selective Inhibitor Design for Kinase Homologs Using Multiobjective Monte Carlo Tree Search.",
+      "authors": [
+        "Yoshizawa T",
+        "Ishida S",
+        "Sato T",
+        "Ohta M",
+        "Honma T",
+        "Terayama K"
+      ],
+      "year": 2022,
+      "venue": "Journal of chemical information and modeling",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36334094/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:40106128",
+      "external_ids": {
+        "PubMed": "40106128",
+        "DOI": "10.1007/s11030-025-11157-y"
+      },
+      "title": "Integrated AI and machine learning pipeline identifies novel WEE1 kinase inhibitors for targeted cancer therapy.",
+      "authors": [
+        "Chandrasekaran J",
+        "Gopal D",
+        "Sureshkumar LV",
+        "Santhiyagu IX",
+        "Senthil Kumar V",
+        "Munuswamy B",
+        "Gani BFHMY",
+        "Agrawal M"
+      ],
+      "year": 2025,
+      "venue": "Molecular diversity",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40106128/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:41739387",
+      "external_ids": {
+        "PubMed": "41739387",
+        "DOI": "10.1007/s11030-026-11486-6"
+      },
+      "title": "AI-driven generative framework integrating ML-QSAR and fragment learning for isoform-selective PI3K inhibitor design.",
+      "authors": [
+        "Sajal H",
+        "Mohan A",
+        "Raju R",
+        "Nadh AG"
+      ],
+      "year": 2026,
+      "venue": "Molecular diversity",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41739387/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:38146659",
+      "external_ids": {
+        "PubMed": "38146659",
+        "DOI": "10.1021/acs.jmedchem.3c01476"
+      },
+      "title": "Discovery of Tetrahydropyrazolopyrazine Derivatives as Potent and Selective MYT1 Inhibitors for the Treatment of Cancer.",
+      "authors": [
+        "Wang Y",
+        "Wang C",
+        "Liu T",
+        "Qi H",
+        "Chen S",
+        "Cai X",
+        "Zhang M",
+        "Aliper A",
+        "Ren F",
+        "Ding X",
+        "Zhavoronkov A"
+      ],
+      "year": 2024,
+      "venue": "Journal of medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38146659/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:41633120",
+      "external_ids": {
+        "PubMed": "41633120",
+        "DOI": "10.1016/j.ejmech.2026.118623"
+      },
+      "title": "Small-molecule modulators of the necroptotic pathway: A medicinal chemistry perspective.",
+      "authors": [
+        "Li DC",
+        "Chen NN",
+        "You QD",
+        "Xu XL"
+      ],
+      "year": 2026,
+      "venue": "European journal of medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41633120/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:40934169",
+      "external_ids": {
+        "PubMed": "40934169",
+        "DOI": "10.1371/journal.pone.0331837"
+      },
+      "title": "AI-assisted discovery of potent FGFR1 inhibitors via virtual screening and in silico analysis.",
+      "authors": [
+        "Shrestha RLS",
+        "Tamang A",
+        "Poudel Chhetri S",
+        "Parajuli N",
+        "Poudel M",
+        "M C S",
+        "Shrestha A",
+        "Shrestha T",
+        "Bharati S",
+        "Maharjan B",
+        "Marasini BP",
+        "Adhikari Subin J"
+      ],
+      "year": 2025,
+      "venue": "PloS one",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40934169/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:41653111",
+      "external_ids": {
+        "PubMed": "41653111",
+        "DOI": "10.1021/acs.jcim.5c02430"
+      },
+      "title": "Subtimizer: Computational Workflow for Structure-Guided Design of Potent and Selective Kinase Peptide Substrates.",
+      "authors": [
+        "Yekeen AA",
+        "Meyer CJ",
+        "McCoy M",
+        "Posner B",
+        "Westover KD"
+      ],
+      "year": 2026,
+      "venue": "Journal of chemical information and modeling",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41653111/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:41766492",
+      "external_ids": {
+        "PubMed": "41766492",
+        "DOI": "10.1080/1062936X.2026.2631024"
+      },
+      "title": "Computational exploration and discovery of dual EGFR-CDK2 kinase inhibitors: AI-ML powered bioisosteric design, 3D QSAR, docking, DFT and ADMET analysis of novel phthalimide derivatives.",
+      "authors": [
+        "Matore BW",
+        "Murmu A",
+        "Roy PP",
+        "Singh J"
+      ],
+      "year": 2026,
+      "venue": "SAR and QSAR in environmental research",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41766492/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:41576687",
+      "external_ids": {
+        "PubMed": "41576687",
+        "DOI": "10.1016/j.compbiomed.2026.111481"
+      },
+      "title": "Graph neural network-guided identification and biological evaluation of potential AKT1 inhibitors for triple-negative breast cancer.",
+      "authors": [
+        "Jaiswal R",
+        "Bhati G",
+        "Shukla S",
+        "Ahmed S",
+        "Siddiqi MI"
+      ],
+      "year": 2026,
+      "venue": "Computers in biology and medicine",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41576687/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:28959952",
+      "external_ids": {
+        "PubMed": "28959952",
+        "DOI": "10.1038/nrd.2017.152"
+      },
+      "title": "Deubiquitylating enzymes and drug discovery: emerging opportunities.",
+      "authors": [
+        "Harrigan JA",
+        "Jacq X",
+        "Martin NM",
+        "Jackson SP"
+      ],
+      "year": 2018,
+      "venue": "Nature reviews. Drug discovery",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28959952/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:40423592",
+      "external_ids": {
+        "PubMed": "40423592",
+        "DOI": "10.1021/acs.chemrev.4c00969"
+      },
+      "title": "Computer-Aided Drug Discovery for Undruggable Targets.",
+      "authors": [
+        "Sun Q",
+        "Wang H",
+        "Xie J",
+        "Wang L",
+        "Mu J",
+        "Li J",
+        "Ren Y",
+        "Lai L"
+      ],
+      "year": 2025,
+      "venue": "Chemical reviews",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40423592/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:41265607",
+      "external_ids": {
+        "PubMed": "41265607",
+        "DOI": "10.1016/j.ijbiomac.2025.149073"
+      },
+      "title": "Drug repurposing and AI-driven discovery of tyrosinase inhibitors, emerging strategies for skin disorders: A review.",
+      "authors": [
+        "Khan M",
+        "Jiang X",
+        "Ahmed I",
+        "Zhang T",
+        "Feng X",
+        "Gao P",
+        "Li J"
+      ],
+      "year": 2025,
+      "venue": "International journal of biological macromolecules",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41265607/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:26658914",
+      "external_ids": {
+        "PubMed": "26658914",
+        "DOI": "10.1007/s00018-015-2104-y"
+      },
+      "title": "Autophagy inhibitors.",
+      "authors": [
+        "Pasquier B"
+      ],
+      "year": 2016,
+      "venue": "Cellular and molecular life sciences : CMLS",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26658914/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:29617326",
+      "external_ids": {
+        "PubMed": "29617326",
+        "DOI": "10.3390/ijms19041080"
+      },
+      "title": "Ubiquitin System.",
+      "authors": [
+        "Nakamura N"
+      ],
+      "year": 2018,
+      "venue": "International journal of molecular sciences",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29617326/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:40543907",
+      "external_ids": {
+        "PubMed": "40543907",
+        "DOI": "10.1016/j.phrs.2025.107834"
+      },
+      "title": "AI-driven discovery of brain-penetrant Galectin-3 inhibitors for Alzheimer's disease therapy.",
+      "authors": [
+        "Liu X",
+        "Xu J",
+        "Zheng S",
+        "Yang Y",
+        "Xie Y",
+        "Liu J",
+        "Zhong J",
+        "Zhang H",
+        "Chen J",
+        "Dai C",
+        "Wang D",
+        "Luo J",
+        "Chen X",
+        "Zhong F",
+        "Ye ZC"
+      ],
+      "year": 2025,
+      "venue": "Pharmacological research",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40543907/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:31762422",
+      "external_ids": {
+        "PubMed": "31762422",
+        "DOI": "10.2174/156802661923191113144238"
+      },
+      "title": "Drug Discovery by Targeting Mutant KRAS.",
+      "authors": [
+        "Ye N"
+      ],
+      "year": 2019,
+      "venue": "Current topics in medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31762422/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:28701139",
+      "external_ids": {
+        "PubMed": "28701139",
+        "DOI": "10.2174/1381612823999170301112648"
+      },
+      "title": "Editorial: (Pharmaco)Metabolomics in Drug Discovery and Individualisation of Treatment.",
+      "authors": [
+        "Katsila T",
+        "Patrinos GP"
+      ],
+      "year": 2017,
+      "venue": "Current pharmaceutical design",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28701139/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:31513505",
+      "external_ids": {
+        "PubMed": "31513505",
+        "DOI": "10.2174/156802661916190828093500"
+      },
+      "title": "GPCR Drug Discovery: Emerging Targets, Novel Approaches and Future Trends.",
+      "authors": [
+        "Zhou J",
+        "Wild C"
+      ],
+      "year": 2019,
+      "venue": "Current topics in medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31513505/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:26156197",
+      "external_ids": {
+        "PubMed": "26156197"
+      },
+      "title": "The Dynamics of Drug Discovery.",
+      "authors": [
+        "Moroni E",
+        "Paladino A",
+        "Colombo G"
+      ],
+      "year": 2015,
+      "venue": "Current topics in medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26156197/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:34779647",
+      "external_ids": {
+        "PubMed": "34779647",
+        "DOI": "10.4155/fmc-2021-0229"
+      },
+      "title": "Molecular glues targeting protein degradation pathways for drug discovery.",
+      "authors": [
+        "Ren C",
+        "Gan X",
+        "Zhou H",
+        "Li J",
+        "Zhang J"
+      ],
+      "year": 2022,
+      "venue": "Future medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34779647/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:40188690",
+      "external_ids": {
+        "PubMed": "40188690",
+        "DOI": "10.1016/j.compbiolchem.2025.108443"
+      },
+      "title": "Accelerating drug discovery targeting dihydroorotate dehydrogenase using machine learning and generative AI approaches.",
+      "authors": [
+        "Krishnamurthy Ganga G"
+      ],
+      "year": 2025,
+      "venue": "Computational biology and chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40188690/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:40412016",
+      "external_ids": {
+        "PubMed": "40412016",
+        "DOI": "10.1016/j.bmc.2025.118240"
+      },
+      "title": "Drug discovery targeting protein arginine methyltransferase 5 (PRMT5): an update.",
+      "authors": [
+        "Gu Z",
+        "Kong W",
+        "Liu X",
+        "Hu L",
+        "Zhou Y",
+        "Liang Z",
+        "Zhang M",
+        "Chen D",
+        "Li F",
+        "Chen W"
+      ],
+      "year": 2025,
+      "venue": "Bioorganic & medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40412016/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:28799507",
+      "external_ids": {
+        "PubMed": "28799507",
+        "DOI": "10.2174/156802661722170726105918"
+      },
+      "title": "Editorial:Shaping Current and Future Kinase Drug Discovery.",
+      "authors": [
+        "Bhalla N"
+      ],
+      "year": 2017,
+      "venue": "Current topics in medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28799507/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:27105293",
+      "external_ids": {
+        "PubMed": "27105293",
+        "DOI": "10.4155/fmc-2016-0008"
+      },
+      "title": "New winds in GPCR-based drug discovery.",
+      "authors": [
+        "Lundstrom K"
+      ],
+      "year": 2016,
+      "venue": "Future medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27105293/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:24680057",
+      "external_ids": {
+        "PubMed": "24680057",
+        "DOI": "10.1016/j.bmc.2014.02.036"
+      },
+      "title": "Drug discovery targeting cell division proteins, microtubules and FtsZ.",
+      "authors": [
+        "Ojima I",
+        "Kumar K",
+        "Awasthi D",
+        "Vineberg JG"
+      ],
+      "year": 2014,
+      "venue": "Bioorganic & medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24680057/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:28964339",
+      "external_ids": {
+        "PubMed": "28964339",
+        "DOI": "10.1016/bs.mcb.2017.07.014"
+      },
+      "title": "cAMP assays in GPCR drug discovery.",
+      "authors": [
+        "Vasudevan NT"
+      ],
+      "year": 2017,
+      "venue": "Methods in cell biology",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28964339/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:41516101",
+      "external_ids": {
+        "PubMed": "41516101",
+        "DOI": "10.3390/ijms27010225"
+      },
+      "title": "Drug Discovery Strategies for Kallikrein-Related Peptidases.",
+      "authors": [
+        "Dreyer T",
+        "Schuster D",
+        "Magdolen V",
+        "Goettig P"
+      ],
+      "year": 2025,
+      "venue": "International journal of molecular sciences",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41516101/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:39132828",
+      "external_ids": {
+        "PubMed": "39132828",
+        "DOI": "10.1021/acs.jmedchem.4c01034"
+      },
+      "title": "Accelerated Discovery of Carbamate Cbl-b Inhibitors Using Generative AI Models and Structure-Based Drug Design.",
+      "authors": [
+        "Quinn TR",
+        "Giblin KA",
+        "Thomson C",
+        "Boerth JA",
+        "Bommakanti G",
+        "Braybrooke E",
+        "Chan C",
+        "Chinn AJ",
+        "Code E",
+        "Cui C",
+        "Fan Y",
+        "Grimster NP",
+        "Kohara K",
+        "Lamb ML",
+        "Ma L",
+        "Mfuh AM",
+        "Robb GR",
+        "Robbins KJ",
+        "Schimpl M",
+        "Tang H",
+        "Ware J",
+        "Wrigley GL",
+        "Xue L",
+        "Zhang Y",
+        "Zhu H",
+        "Hughes SJ"
+      ],
+      "year": 2024,
+      "venue": "Journal of medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39132828/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:39075888",
+      "external_ids": {
+        "PubMed": "39075888",
+        "DOI": "10.1080/17460441.2024.2385603"
+      },
+      "title": "Targeting polo-like kinase 1: advancements and future directions in anti-cancer drug discovery.",
+      "authors": [
+        "Raab M",
+        "Becker S",
+        "Sanhaji M"
+      ],
+      "year": 2024,
+      "venue": "Expert opinion on drug discovery",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39075888/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:28800229",
+      "external_ids": {
+        "PubMed": "28800229",
+        "DOI": "10.1021/acs.jmedchem.7b00404"
+      },
+      "title": "Fragment-Based Drug Discovery of Phosphodiesterase Inhibitors.",
+      "authors": [
+        "Svensson F",
+        "Bender A",
+        "Bailey D"
+      ],
+      "year": 2018,
+      "venue": "Journal of medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28800229/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:25440494",
+      "external_ids": {
+        "PubMed": "25440494",
+        "DOI": "10.2174/1568026614666141127115130"
+      },
+      "title": "Multicomponent reactions in antimitotic drug discovery.",
+      "authors": [
+        "Cores A",
+        "Carbajales C",
+        "Coelho A"
+      ],
+      "year": 2014,
+      "venue": "Current topics in medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25440494/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:32312423",
+      "external_ids": {
+        "PubMed": "32312423",
+        "DOI": "10.1016/bs.apcsb.2019.11.012"
+      },
+      "title": "Protein-protein complexes as targets for drug discovery against infectious diseases.",
+      "authors": [
+        "Akhter Y",
+        "Hussain R"
+      ],
+      "year": 2020,
+      "venue": "Advances in protein chemistry and structural biology",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32312423/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:38777110",
+      "external_ids": {
+        "PubMed": "38777110",
+        "DOI": "10.1016/j.phrs.2024.107217"
+      },
+      "title": "Small molecule drug discovery targeting the JAK-STAT pathway.",
+      "authors": [
+        "Lv Y",
+        "Mi P",
+        "Babon JJ",
+        "Fan G",
+        "Qi J",
+        "Cao L",
+        "Lang J",
+        "Zhang J",
+        "Wang F",
+        "Kobe B"
+      ],
+      "year": 2024,
+      "venue": "Pharmacological research",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38777110/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:31902900",
+      "external_ids": {
+        "PubMed": "31902900",
+        "DOI": "10.1248/cpb.c19-00741"
+      },
+      "title": "Drug Discovery Researches on Modulators of Lysine-Modifying Enzymes Based on Strategic Chemistry Approaches.",
+      "authors": [
+        "Itoh Y"
+      ],
+      "year": 2020,
+      "venue": "Chemical & pharmaceutical bulletin",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31902900/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:31313595",
+      "external_ids": {
+        "PubMed": "31313595",
+        "DOI": "10.4155/fmc-2018-0416"
+      },
+      "title": "Thiazole in the targeted anticancer drug discovery.",
+      "authors": [
+        "Ayati A",
+        "Emami S",
+        "Moghimi S",
+        "Foroumadi A"
+      ],
+      "year": 2019,
+      "venue": "Future medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31313595/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:30289209",
+      "external_ids": {
+        "PubMed": "30289209",
+        "DOI": "10.1002/tcr.201800074"
+      },
+      "title": "Bromodomain Drug Discovery - the Past, the Present, and the Future.",
+      "authors": [
+        "Pervaiz M",
+        "Mishra P",
+        "Günther S"
+      ],
+      "year": 2018,
+      "venue": "Chemical record (New York, N.Y.)",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30289209/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:27178386",
+      "external_ids": {
+        "PubMed": "27178386",
+        "DOI": "10.1016/j.bmc.2016.05.004"
+      },
+      "title": "Drug discovery strategies to outer membrane targets in Gram-negative pathogens.",
+      "authors": [
+        "Brown DG"
+      ],
+      "year": 2016,
+      "venue": "Bioorganic & medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27178386/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:38529602",
+      "external_ids": {
+        "PubMed": "38529602",
+        "DOI": "10.2174/0109298673294251240229070740"
+      },
+      "title": "Fragment-based Drug Discovery Strategy and its Application to the Design of SARS-CoV-2 Main Protease Inhibitor.",
+      "authors": [
+        "Jiang Y",
+        "Wu Y",
+        "Wang J",
+        "Ma Y",
+        "Yu H",
+        "Wang Z"
+      ],
+      "year": 2024,
+      "venue": "Current medicinal chemistry",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38529602/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    },
+    {
+      "paper_id": "PMID:17313361",
+      "external_ids": {
+        "PubMed": "17313361",
+        "DOI": "10.2174/138161207779313560"
+      },
+      "title": "Aspartic proteases in drug discovery.",
+      "authors": [
+        "Eder J",
+        "Hommel U",
+        "Cumin F",
+        "Martoglio B",
+        "Gerhartz B"
+      ],
+      "year": 2007,
+      "venue": "Current pharmaceutical design",
+      "abstract": null,
+      "tldr": null,
+      "citation_count": 0,
+      "reference_count": 0,
+      "influential_citation_count": 0,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17313361/",
+      "pdf_url": null,
+      "is_open_access": false,
+      "key_contribution": null,
+      "relevance_score": null,
+      "verification_status": "verified",
+      "validation_errors": [],
+      "is_valid_for_use": true
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+Metadata-Version: 2.4
+Name: paper-introduction-agent
+Version: 0.1.0
+Summary: AI Agent for writing academic paper introductions with zero-hallucination citations
+Author-email: Author <author@example.com>
+License: MIT
+Project-URL: Homepage, https://github.com/example/paper-introduction-agent
+Project-URL: Repository, https://github.com/example/paper-introduction-agent
+Keywords: academic,paper,citations,semantic-scholar,langchain
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: pydantic<3.0,>=2.0
+Requires-Dist: langchain>=0.3.0
+Requires-Dist: langgraph>=0.2.0
+Requires-Dist: langchain-openai>=0.2.0
+Requires-Dist: openai>=1.50.0
+Requires-Dist: aiohttp>=3.9.0
+Requires-Dist: aiohttp-socks>=0.9.0
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: tenacity>=8.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.23.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.0.0; extra == "dev"
+Requires-Dist: black>=24.0.0; extra == "dev"
+Requires-Dist: ruff>=0.6.0; extra == "dev"
+Requires-Dist: mypy>=1.8.0; extra == "dev"
+Requires-Dist: respx>=0.21.0; extra == "dev"
+
+# Paper Introduction Agent
+
+基于 Python 和 LangChain 的 AI Agent，用于撰写**零幻觉参考文献**的学术论文引言。
+
+## 核心特性
+
+- **零幻觉保证**：所有引用必须通过 Semantic Scholar API 真实检索
+- **结构化引文**：使用 Pydantic 模型确保数据完整性
+- **多步骤工作流**：规划 → 检索 → 提取 → 撰写 → 验证
+- **代理支持**：内置 HTTP/HTTPS/SOCKS 代理配置
+
+## 快速开始
+
+### 1. 安装依赖
+
+```bash
+pip install -e ".[dev]"
+```
+
+### 2. 配置环境变量
+
+```bash
+cp .env.example .env
+# 编辑 .env 文件，填入 API 密钥
+```
+
+必需环境变量：
+- `OPENAI_API_KEY` - OpenAI API 密钥
+- `HTTP_PROXY` / `HTTPS_PROXY` - 代理配置（如需要）
+
+可选环境变量：
+- `SEMANTIC_SCHOLAR_API_KEY` - Semantic Scholar API 密钥（提高限流）
+
+### 3. 使用示例
+
+```python
+import asyncio
+from paper_agent.agent import PaperIntroductionAgent
+
+async def main():
+    agent = PaperIntroductionAgent()
+
+    result = await agent.generate(
+        topic="machine learning in drug discovery",
+        save_citations_path="citations.json"
+    )
+
+    print(result.introduction)
+    print(f"\n引文数量: {result.citation_count}")
+    print(f"验证通过: {result.is_valid}")
+
+asyncio.run(main())
+```
+
+## 项目结构
+
+```
+article_introduction/
+├── src/paper_agent/
+│   ├── models/
+│   │   └── citations.py          # 引文数据结构 (Pydantic)
+│   ├── tools/
+│   │   └── semantic_scholar.py   # Semantic Scholar API 工具
+│   ├── workflow/
+│   │   ├── state.py              # 工作流状态定义
+│   │   └── nodes.py              # LangGraph 工作流节点
+│   └── agent.py                  # 主 Agent 接口
+├── tests/                         # 测试文件
+└── examples/                      # 使用示例
+```
+
+## 零幻觉保证机制
+
+1. **结构化存储**：所有引用以 `CitationCard` 形式存储，禁止直接存储 LLM 生成的引用
+2. **分离存储与生成**：检索数据与生成文本完全分离，撰写阶段只读取 JSON 中的数据
+3. **验证节点**：最终验证步骤检查所有文中引用是否在 `CitationCollection` 中存在
+
+## 工作流
+
+```
+┌─────────────┐     ┌─────────────┐     ┌─────────────┐
+│   Planning  │ --> │  Retrieving │ --> │  Extracting │
+│  (规划主题)  │     │  (检索论文)  │     │ (提取JSON)  │
+└─────────────┘     └─────────────┘     └──────┬──────┘
+                                                │
+                       ┌────────────────────────┘
+                       v
+┌─────────────┐     ┌─────────────┐     ┌─────────────┐
+│  Validating │ <-- │   Writing   │ <-- │   Storing   │
+│  (交叉验证)  │     │  (撰写引言)  │     │  (存储JSON) │
+└─────────────┘     └─────────────┘     └─────────────┘
+```
+
+## 数据模型
+
+### CitationCard
+
+标准化的引文卡片：
+
+```python
+class CitationCard(BaseModel):
+    paper_id: str                    # Semantic Scholar ID
+    title: str
+    authors: List[str]
+    year: int
+    venue: Optional[str]
+    abstract: str                    # 原始摘要
+    tldr: Optional[str]              # Semantic Scholar TLDR
+    citation_count: int
+    url: Optional[str]
+    key_contribution: Optional[str]  # 提取的核心贡献
+    relevance_score: Optional[float] # 相关性评分
+```
+
+## 许可证
+
+MIT

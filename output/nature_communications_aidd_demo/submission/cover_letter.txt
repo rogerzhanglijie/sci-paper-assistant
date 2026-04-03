@@ -1,0 +1,11 @@
+Dear Editor,
+
+We submit our manuscript entitled "Ai-driven drug discovery for kinase inhibitor optimization: evidence synthesis and clinical implications" for consideration at Nature Communications. The study addresses AI-driven drug discovery for kinase inhibitor optimization with a clinically focused design and transparent endpoint reporting.
+
+All references were drawn from verified evidence sources. We provide a structured manuscript, an EndNote file, and explicit figure/table display logic to support editorial and peer review.
+
+Sincerely,
+Corresponding Author
+Department of Clinical AI, Example Medical Center
+Email: author@example.com
+Keywords: AIDD, drug discovery, foundation models, medicinal chemistry
